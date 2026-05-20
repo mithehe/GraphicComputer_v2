@@ -1,0 +1,12 @@
+﻿cl : command line warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  example1.cpp
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(32,42): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(138,47): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(145,50): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(145,74): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(152,55): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(157,66): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(157,90): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(201,15): warning C4305: '-=': truncation from 'double' to 'GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(204,15): warning C4305: '+=': truncation from 'double' to 'GLfloat'
+  GLSLExperiment.vcxproj -> D:\Nam_2\DoHoaMayTinh\ThucHanh\Chong_chong\BaiTHso6_2_Projection_View_Model\Debug\GLSLExperiment.exe

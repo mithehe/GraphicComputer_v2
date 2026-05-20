@@ -1,0 +1,21 @@
+﻿cl : command line warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  InitShader.cpp
+  example1.cpp
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(32,42): warning C4305: 'initializing': truncation from 'double' to 'GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(138,43): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(144,50): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(144,72): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(148,51): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(148,73): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(152,51): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(152,76): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(156,50): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(156,75): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(163,48): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(163,93): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(190,49): warning C4305: 'argument': truncation from 'double' to 'const GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(206,19): warning C4305: '+=': truncation from 'double' to 'GLfloat'
+D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\GLSLExperiment\example1.cpp(210,19): warning C4305: '-=': truncation from 'double' to 'GLfloat'
+  Generating Code...
+example1.obj : warning LNK4075: ignoring '/EDITANDCONTINUE' due to '/SAFESEH' specification
+  GLSLExperiment.vcxproj -> D:\Nam_2\DoHoaMayTinh\ThucHanh\3_De\Ngan_keo\BaiTHso6_2_Projection_View_Model\Debug\GLSLExperiment.exe

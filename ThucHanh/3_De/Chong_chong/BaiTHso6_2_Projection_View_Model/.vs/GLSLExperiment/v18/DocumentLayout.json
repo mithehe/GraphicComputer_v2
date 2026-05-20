@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nam_2\\DoHoaMayTinh\\ThucHanh\\Chong_chong\\BaiTHso6_2_Projection_View_Model\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1654A1CC-FA42-415F-8E83-6905FA03B52A}|GLSLExperiment\\GLSLExperiment.vcxproj|D:\\Nam_2\\DoHoaMayTinh\\ThucHanh\\Chong_chong\\BaiTHso6_2_Projection_View_Model\\GLSLExperiment\\example1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1654A1CC-FA42-415F-8E83-6905FA03B52A}|GLSLExperiment\\GLSLExperiment.vcxproj|solutionrelative:GLSLExperiment\\example1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "example1.cpp",
+              "DocumentMoniker": "D:\\Nam_2\\DoHoaMayTinh\\ThucHanh\\Chong_chong\\BaiTHso6_2_Projection_View_Model\\GLSLExperiment\\example1.cpp",
+              "RelativeDocumentMoniker": "GLSLExperiment\\example1.cpp",
+              "ToolTip": "D:\\Nam_2\\DoHoaMayTinh\\ThucHanh\\Chong_chong\\BaiTHso6_2_Projection_View_Model\\GLSLExperiment\\example1.cpp",
+              "RelativeToolTip": "GLSLExperiment\\example1.cpp",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAmwK0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T15:29:18.729Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
